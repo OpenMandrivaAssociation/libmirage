@@ -8,11 +8,11 @@
 Summary:	CD-ROM image access library
 Name:		libmirage
 Version:	3.3.2
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		System/Libraries
 Source0:	https://downloads.sourceforge.net/cdemu/%{name}-%{version}.tar.xz
-Url:		https://cdemu.sourceforge.net/
+Url:		https://cdemu.sourceforge.io/
 BuildRequires:	bison
 BuildRequires:	flex
 BuildRequires:	cmake
